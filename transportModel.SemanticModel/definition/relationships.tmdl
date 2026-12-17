@@ -1,0 +1,26 @@
+relationship 426b2f83-2141-099a-b9e1-17318d12d7c9
+	fromColumn: plant.dateKey
+	toColumn: calendar.Date
+
+relationship 28e96ed3-607b-eb7f-5209-a1500d157f3d
+	fromColumn: truck.dateKey
+	toColumn: calendar.Date
+
+relationship 8ff68fa4-6eb3-3426-04ce-27a0cbad9708
+	fromColumn: barge.date
+	toColumn: calendar.Date
+
+relationship 23add43b-d9bc-4a7d-2cfc-b3d1ac1181ee
+	toCardinality: many
+	fromColumn: barge.city
+	toColumn: statecityriver.city
+
+relationship b8d74c5a-ea31-e67b-ac3d-ad2283153a0f
+	fromColumn: rail.dateKey
+	toColumn: calendar.Date
+
+relationship 43e2522d-fed0-51c0-104f-439c5e8e87dd
+	crossFilteringBehavior: bothDirections
+	fromColumn: rail.origin_state
+	toColumn: states.stateShort
+

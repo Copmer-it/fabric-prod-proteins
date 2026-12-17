@@ -1,0 +1,113 @@
+table truck_barge_weekly
+	lineageTag: 05fcceac-e15e-4cf3-9f84-14e71d44c7d7
+	sourceLineageTag: [dbo].[truck_barge_weekly]
+
+	column State
+		dataType: string
+		lineageTag: e5198560-febb-4c51-848e-0987674e540f
+		sourceLineageTag: State
+		summarizeBy: none
+		sourceColumn: State
+
+		annotation SummarizationSetBy = Automatic
+
+	column River
+		dataType: string
+		lineageTag: 0399cbf7-5c55-41be-bb95-45ed212170a8
+		sourceLineageTag: River
+		summarizeBy: none
+		sourceColumn: River
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeekStart
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 7c8797d5-0d8a-4bb9-be00-78598d26b959
+		sourceLineageTag: WeekStart
+		summarizeBy: none
+		sourceColumn: WeekStart
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeekEnd
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: eab2fd49-11bf-4853-aad8-3aa7b1aad953
+		sourceLineageTag: WeekEnd
+		summarizeBy: none
+		sourceColumn: WeekEnd
+
+		annotation SummarizationSetBy = Automatic
+
+	column Week
+		dataType: string
+		lineageTag: 6a7adac5-976c-493d-ba7c-cb1db93af4ce
+		sourceLineageTag: Week
+		summarizeBy: none
+		sourceColumn: Week
+		sortByColumn: WeekStart
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column Price
+		dataType: double
+		lineageTag: 3e422d28-f3b9-4012-9046-b7588c1ae408
+		sourceLineageTag: Price
+		summarizeBy: sum
+		sourceColumn: Price
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TruckRate75
+		dataType: double
+		lineageTag: d15cff61-326f-456e-ac78-7a5c1b9a81a2
+		sourceLineageTag: TruckRate75
+		summarizeBy: sum
+		sourceColumn: TruckRate75
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column BargeRate
+		dataType: double
+		lineageTag: dc318929-8322-44e8-ba4e-7a9e593df8a0
+		sourceLineageTag: BargeRate
+		summarizeBy: sum
+		sourceColumn: BargeRate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CityCount
+		dataType: int64
+		formatString: 0
+		lineageTag: 846c20d5-8cc4-404e-bb17-82ea8b05c02c
+		sourceLineageTag: CityCount
+		summarizeBy: sum
+		sourceColumn: CityCount
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mode
+		dataType: string
+		lineageTag: 106c26f8-67f7-4d89-8e5c-cdd09380ca54
+		sourceLineageTag: Mode
+		summarizeBy: none
+		sourceColumn: Mode
+
+		annotation SummarizationSetBy = Automatic
+
+	partition truck_barge_weekly = entity
+		mode: directLake
+		source
+			entityName: truck_barge_weekly
+			schemaName: dbo
+			expressionSource: 'DirectLake - Railway_Data'
+

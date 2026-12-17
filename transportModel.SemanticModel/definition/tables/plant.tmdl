@@ -1,0 +1,246 @@
+table plant
+	lineageTag: 067c2e8f-a062-48a6-9cd8-fdd5423d7fe5
+	sourceLineageTag: [dbo].[plant]
+
+	column office_name
+		dataType: string
+		lineageTag: b717be16-4e1d-4f27-83a6-19cf4f7edb26
+		sourceLineageTag: office_name
+		summarizeBy: none
+		sourceColumn: office_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column office_city
+		dataType: string
+		lineageTag: 1dc2372d-c963-452b-88bb-96a66f556e44
+		sourceLineageTag: office_city
+		summarizeBy: none
+		sourceColumn: office_city
+
+		annotation SummarizationSetBy = Automatic
+
+	column office_state
+		dataType: string
+		lineageTag: 61a9d2cd-f7ea-4e0a-9cc6-5ef62b88fa83
+		sourceLineageTag: office_state
+		summarizeBy: none
+		sourceColumn: office_state
+
+		annotation SummarizationSetBy = Automatic
+
+	column report_begin_date
+		dataType: string
+		lineageTag: 6979a15b-e191-45b1-8f65-9fbe60ba8ced
+		sourceLineageTag: report_begin_date
+		summarizeBy: none
+		sourceColumn: report_begin_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column report_end_date
+		dataType: string
+		lineageTag: b929f830-ba24-43f6-9bd8-380fba824ad1
+		sourceLineageTag: report_end_date
+		summarizeBy: none
+		sourceColumn: report_end_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column published_date
+		dataType: string
+		lineageTag: 6ccd13eb-5375-465a-9e3e-223dc3ec4c4b
+		sourceLineageTag: published_date
+		summarizeBy: none
+		sourceColumn: published_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column commodity
+		dataType: string
+		lineageTag: 31e89c71-cb5b-43b3-8a4b-9aeccc28fa29
+		sourceLineageTag: commodity
+		summarizeBy: none
+		sourceColumn: commodity
+
+		annotation SummarizationSetBy = Automatic
+
+	column market_type
+		dataType: string
+		lineageTag: 4febafc4-54fb-4c94-a48f-2323c0c90fb2
+		sourceLineageTag: market_type
+		summarizeBy: none
+		sourceColumn: market_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column slug_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 5b7e3c9a-5549-4e20-8a92-af53f19cfbe9
+		sourceLineageTag: slug_id
+		summarizeBy: sum
+		sourceColumn: slug_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column slug_name
+		dataType: string
+		lineageTag: 5e5ecefa-bd28-4e25-a5b5-a1113e12741d
+		sourceLineageTag: slug_name
+		summarizeBy: none
+		sourceColumn: slug_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column report_title
+		dataType: string
+		lineageTag: ce8cf491-786c-4666-96cb-0eb18c1ba4c2
+		sourceLineageTag: report_title
+		summarizeBy: none
+		sourceColumn: report_title
+
+		annotation SummarizationSetBy = Automatic
+
+	column report_date
+		dataType: string
+		lineageTag: 9b45ef3b-d555-4735-9446-5e36c93a5fe3
+		sourceLineageTag: report_date
+		summarizeBy: none
+		sourceColumn: report_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column grp
+		dataType: string
+		lineageTag: d444ed99-8161-4e7b-a1b3-f90e9db233d6
+		sourceLineageTag: grp
+		summarizeBy: none
+		sourceColumn: grp
+
+		annotation SummarizationSetBy = Automatic
+
+	column cat
+		dataType: string
+		lineageTag: 3427171c-6f99-4a04-8bb1-7ec279b977f5
+		sourceLineageTag: cat
+		summarizeBy: none
+		sourceColumn: cat
+
+		annotation SummarizationSetBy = Automatic
+
+	column trade_loc
+		dataType: string
+		lineageTag: bdc1dbfa-0983-47d0-9cea-edc329f5789b
+		sourceLineageTag: trade_loc
+		summarizeBy: none
+		sourceColumn: trade_loc
+
+		annotation SummarizationSetBy = Automatic
+
+	column variety
+		dataType: string
+		lineageTag: 18bdf9df-c649-4025-a61d-903dfa48358c
+		sourceLineageTag: variety
+		summarizeBy: none
+		sourceColumn: variety
+
+		annotation SummarizationSetBy = Automatic
+
+	column application
+		dataType: string
+		lineageTag: 1117c9f3-32b4-456d-8c33-9ffe0c219057
+		sourceLineageTag: application
+		summarizeBy: none
+		sourceColumn: application
+
+		annotation SummarizationSetBy = Automatic
+
+	column price_unit
+		dataType: string
+		lineageTag: 42d440ed-4d1e-42b9-a0cd-0ebccd04b51a
+		sourceLineageTag: price_unit
+		summarizeBy: none
+		sourceColumn: price_unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column price
+		dataType: double
+		lineageTag: 0eb973f2-d723-4d79-a1f4-2b330a1e5db4
+		sourceLineageTag: price
+		summarizeBy: sum
+		sourceColumn: price
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column value_unit
+		dataType: string
+		lineageTag: c2bfb215-f2d4-4598-8082-7868d4796db4
+		sourceLineageTag: value_unit
+		summarizeBy: none
+		sourceColumn: value_unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column value
+		dataType: double
+		lineageTag: 2b4e9aad-6201-4894-a487-e5c18b0d8cbe
+		sourceLineageTag: value
+		summarizeBy: sum
+		sourceColumn: value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column value_change
+		dataType: string
+		lineageTag: dc79fdc1-d527-4f1f-a37a-924eb72860df
+		sourceLineageTag: value_change
+		summarizeBy: none
+		sourceColumn: value_change
+
+		annotation SummarizationSetBy = Automatic
+
+	column value_week_ago
+		dataType: double
+		lineageTag: 429dfddf-592e-463d-9f3f-4b9f270b881c
+		sourceLineageTag: value_week_ago
+		summarizeBy: sum
+		sourceColumn: value_week_ago
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column value_year_ago
+		dataType: double
+		lineageTag: 6d23183d-f655-46fe-a1a7-a8a0ed3da969
+		sourceLineageTag: value_year_ago
+		summarizeBy: sum
+		sourceColumn: value_year_ago
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dateKey
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: e90b6ba2-b4fb-475a-98dc-6a6e6c8a4c66
+		sourceLineageTag: dateKey
+		summarizeBy: none
+		sourceColumn: dateKey
+
+		annotation SummarizationSetBy = Automatic
+
+	partition plant = entity
+		mode: directLake
+		source
+			entityName: plant
+			schemaName: dbo
+			expressionSource: 'DirectLake - Railway_Data'
+

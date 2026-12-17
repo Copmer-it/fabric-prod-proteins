@@ -1,0 +1,87 @@
+table truck
+	lineageTag: 5479efd2-4329-4cbf-8afd-b02a14034618
+	sourceLineageTag: [dbo].[truck]
+
+	column year
+		dataType: string
+		lineageTag: ae8bd3ff-b77d-475a-968f-689dba93a21d
+		sourceLineageTag: year
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column quarter
+		dataType: string
+		lineageTag: 4af6d685-c12b-4a2b-9fa2-1c6402440419
+		sourceLineageTag: quarter
+		summarizeBy: none
+		sourceColumn: quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: 665a3b14-4036-48fa-84c2-ccf5f6be2365
+		sourceLineageTag: region
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column date
+		dataType: string
+		lineageTag: 5832c90b-a6e7-4de8-9b23-9eca830e082d
+		sourceLineageTag: date
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+	column yearquarter
+		dataType: string
+		lineageTag: a030a052-152a-4500-83ff-ce1c7e26ff96
+		sourceLineageTag: yearquarter
+		summarizeBy: none
+		sourceColumn: yearquarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column distance
+		dataType: int64
+		formatString: 0
+		lineageTag: 0bb4571b-cc8c-4484-b3ea-9722da6879ab
+		sourceLineageTag: distance
+		summarizeBy: sum
+		sourceColumn: distance
+
+		annotation SummarizationSetBy = Automatic
+
+	column dateKey
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 51a9f05c-b3db-47ac-8d3f-f2c13d4f87c1
+		sourceLineageTag: dateKey
+		summarizeBy: none
+		sourceColumn: dateKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column rate_mile_truckload
+		dataType: double
+		lineageTag: 2f0e33e0-bbd3-4d0a-9d2a-3e0b44076982
+		sourceLineageTag: rate_mile_truckload
+		summarizeBy: sum
+		sourceColumn: rate_mile_truckload
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition truck = entity
+		mode: directLake
+		source
+			entityName: truck
+			schemaName: dbo
+			expressionSource: 'DirectLake - Railway_Data'
+

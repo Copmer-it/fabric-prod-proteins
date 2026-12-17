@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Lakehouse",
+    "displayName": "Railway_Data"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c286910b-1935-97b9-446a-24d3eaef0938"
+  }
+}

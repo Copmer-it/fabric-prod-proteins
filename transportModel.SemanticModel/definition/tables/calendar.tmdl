@@ -1,0 +1,172 @@
+table calendar
+	lineageTag: f390b3bb-bf82-4637-844e-9a31c602043f
+	sourceLineageTag: [dbo].[calendar]
+
+	column Date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 0432d5ec-8287-4751-8434-2f0caab55b43
+		sourceLineageTag: Date
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 52e2f944-8e7c-45a0-a32a-332c15c4411a
+		sourceLineageTag: Year
+		summarizeBy: sum
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: int64
+		formatString: 0
+		lineageTag: b642597f-977f-42e8-99ab-6b97a45fb3c4
+		sourceLineageTag: Month
+		summarizeBy: sum
+		sourceColumn: Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column Day
+		dataType: int64
+		formatString: 0
+		lineageTag: 95d3f45b-5416-4a94-91e7-efde729b5016
+		sourceLineageTag: Day
+		summarizeBy: sum
+		sourceColumn: Day
+
+		annotation SummarizationSetBy = Automatic
+
+	column DayOfWeek
+		dataType: int64
+		formatString: 0
+		lineageTag: 38013b42-d3fb-424b-bbdf-15ca4015ca1e
+		sourceLineageTag: DayOfWeek
+		summarizeBy: sum
+		sourceColumn: DayOfWeek
+
+		annotation SummarizationSetBy = Automatic
+
+	column DayName
+		dataType: string
+		lineageTag: 803039c7-d575-4cc2-80e5-bff6495b8781
+		sourceLineageTag: DayName
+		summarizeBy: none
+		sourceColumn: DayName
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsWeekend
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 6e0d49a7-dd4c-47d5-b51b-e0ceed99bc61
+		sourceLineageTag: IsWeekend
+		summarizeBy: none
+		sourceColumn: IsWeekend
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthName
+		dataType: string
+		lineageTag: a8fe1d7f-b816-444c-b08b-10ea51e089b2
+		sourceLineageTag: MonthName
+		summarizeBy: none
+		sourceColumn: MonthName
+		sortByColumn: Month
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearMonth
+		dataType: string
+		lineageTag: 23f8127d-dce1-4f92-b0cc-eb1853bb8b15
+		sourceLineageTag: YearMonth
+		summarizeBy: none
+		sourceColumn: YearMonth
+		sortByColumn: Date
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column QuarterNumber
+		dataType: int64
+		formatString: 0
+		lineageTag: 9b91c643-2c84-433d-8a78-e53c30ea86d4
+		sourceLineageTag: QuarterNumber
+		summarizeBy: sum
+		sourceColumn: QuarterNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column ISOWeek
+		dataType: int64
+		formatString: 0
+		lineageTag: 1a92e9a6-c79a-40f6-9e0c-62edce62d37a
+		sourceLineageTag: ISOWeek
+		summarizeBy: sum
+		sourceColumn: ISOWeek
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearQuarter
+		dataType: string
+		lineageTag: 951caba2-b4f5-4fb3-9379-5eb53c5ca5b5
+		sourceLineageTag: YearQuarter
+		summarizeBy: none
+		sourceColumn: YearQuarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column Week
+		dataType: string
+		lineageTag: a0b45237-b5a4-44fe-8ea4-a88a300d50c6
+		sourceLineageTag: Week
+		summarizeBy: none
+		sourceColumn: Week
+
+		annotation SummarizationSetBy = Automatic
+
+	column year_iso_calendar
+		dataType: int64
+		formatString: 0
+		lineageTag: 94771886-ac44-4237-8aa6-45a7470d4660
+		sourceLineageTag: year_iso_calendar
+		summarizeBy: sum
+		sourceColumn: year_iso_calendar
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeekStart
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 026310e5-f7ec-4db5-abb9-ed5a30386809
+		sourceLineageTag: WeekStart
+		summarizeBy: none
+		sourceColumn: WeekStart
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeekEnd
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: d31ae351-7782-4b86-b610-7216a3909473
+		sourceLineageTag: WeekEnd
+		summarizeBy: none
+		sourceColumn: WeekEnd
+
+		annotation SummarizationSetBy = Automatic
+
+	partition calendar = entity
+		mode: directLake
+		source
+			entityName: calendar
+			schemaName: dbo
+			expressionSource: 'DirectLake - Railway_Data'
+

@@ -1,0 +1,74 @@
+table Calculations
+	lineageTag: f73c27c4-f366-44e8-a7da-731432dbab7e
+
+	measure 'Total Cost' = SUM(all_weekly[Value])
+		lineageTag: 4224d7d9-1394-489e-a693-5026e009f2d0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure firstYear = CALCULATE(year(min('all_weekly'[WeekStart])), REMOVEFILTERS('calendar'))
+		formatString: 0
+		lineageTag: 356084fb-42fe-411d-96f0-61b8f171ee03
+
+	measure lastYear = CALCULATE(year(max('all_weekly'[WeekStart])), REMOVEFILTERS('calendar'))
+		formatString: 0
+		lineageTag: 0edd5754-2458-4d44-8c8c-53a0522fd845
+
+	measure 'Latest WeekStart' =
+			
+			CALCULATE(
+			    MAX( 'all_weekly'[WeekStart] ),
+			    REMOVEFILTERS()
+			)
+		formatString: General Date
+		lineageTag: 1cd244de-9073-4078-bfe7-c6b522711ae7
+
+	measure 'Is Latest Week' =
+			
+			IF(
+			    SELECTEDVALUE( 'all_weekly'[WeekStart] ) = [Latest WeekStart],
+			    1,
+			    0
+			)
+		formatString: 0
+		lineageTag: f0b9483a-7ad0-426a-9905-09ca9d9c40d3
+
+	measure 'Total Cost Latest Week' =
+			
+			VAR LatestWeek = [Latest WeekStart]
+			RETURN
+			CALCULATE(
+			    [Total Cost],
+			    REMOVEFILTERS( 'calendar' ),
+			    'calendar'[WeekStart] = LatestWeek
+			)
+		lineageTag: e4b28137-8b26-453d-af95-cfa9d6771279
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure TableHeadline = "Total Cost from state to corridor " & [Latest WeekStart]
+		lineageTag: 7b62f98c-4165-4c27-a8ec-d465f3d54d83
+
+	column Column
+		formatString: 0
+		lineageTag: fc3f8bdb-482a-44c0-99a1-93a7b32f89d3
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Calculations = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = 24fac52af9154fa88553020249afa38b
+
+	annotation 436ba87b-9c83-4389-a31b-ebd06a36be98 = {"Expression":"{}"}
+
+	annotation 277cc1b9-af89-4597-8e15-cacc25c0886b = ```
+			An Evaluate statement cannot return a table without columns.
+			{"RootActivityId":"C35BA8BC-9583-4933-BB03-5E9A5ED00E96"}
+			
+			```
+

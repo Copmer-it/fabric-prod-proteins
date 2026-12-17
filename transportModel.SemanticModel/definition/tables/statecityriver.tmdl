@@ -1,0 +1,47 @@
+table statecityriver
+	lineageTag: dee5a533-5ee5-45c4-95c2-ac12c71bbc2e
+	sourceLineageTag: [dbo].[statecityriver]
+
+	column state
+		dataType: string
+		lineageTag: 109c9ad3-ec85-48f1-9147-79566bc27b10
+		sourceLineageTag: state
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = Automatic
+
+	column city
+		dataType: string
+		lineageTag: 11278b1a-1344-4799-801a-5d67f79eb3ca
+		sourceLineageTag: city
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column river
+		dataType: string
+		lineageTag: d8110ca5-e2b9-4f11-a3de-f69f2e34b645
+		sourceLineageTag: river
+		summarizeBy: none
+		sourceColumn: river
+
+		annotation SummarizationSetBy = Automatic
+
+	column stateShort
+		dataType: string
+		lineageTag: fcbe77f3-6c0a-4035-8632-809afdb5cd38
+		sourceLineageTag: stateShort
+		summarizeBy: none
+		sourceColumn: stateShort
+
+		annotation SummarizationSetBy = Automatic
+
+	partition statecityriver = entity
+		mode: directLake
+		source
+			entityName: statecityriver
+			schemaName: dbo
+			expressionSource: 'DirectLake - Railway_Data'
+

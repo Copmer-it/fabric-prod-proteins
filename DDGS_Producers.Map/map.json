@@ -1,0 +1,77 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/map/definition/1.0.0/schema.json",
+  "basemap": {
+    "options": null,
+    "controls": null,
+    "backgroundColor": null,
+    "theme": null
+  },
+  "dataSources": {
+    "lakehouses": [
+      {
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactId": "c286910b-1935-97b9-446a-24d3eaef0938"
+      }
+    ],
+    "kqlDataBases": []
+  },
+  "layerSources": [
+    {
+      "id": "b468dbb1-bf24-4f7d-bdc2-ccb9ab5835cc",
+      "name": "Railway",
+      "type": "pmtiles",
+      "options": null,
+      "parentArtifactId": "c286910b-1935-97b9-446a-24d3eaef0938",
+      "relativePath": "Files/Railway.pmtiles",
+      "querysetTabId": null,
+      "latitudeColumnName": null,
+      "longitudeColumnName": null,
+      "geometryColumnName": null,
+      "refreshIntervalMs": 0
+    }
+  ],
+  "layerSettings": [
+    {
+      "id": "e8f68faa-4f1f-42fb-8267-a157bd825121",
+      "name": "Railway (BNSF_Line)",
+      "sourceId": "b468dbb1-bf24-4f7d-bdc2-ccb9ab5835cc",
+      "sourceLayerId": "BNSF_Line",
+      "options": "{\"color\":\"#B6C24E\",\"type\":\"vector\",\"visible\":true,\"sourceLayer\":\"BNSF_Line\"}"
+    },
+    {
+      "id": "5859b965-2e9e-459f-8171-0a998e3db282",
+      "name": "Railway (CN_Line)",
+      "sourceId": "b468dbb1-bf24-4f7d-bdc2-ccb9ab5835cc",
+      "sourceLayerId": "CN_Line",
+      "options": "{\"color\":\"#118DFF\",\"type\":\"vector\",\"visible\":true,\"sourceLayer\":\"CN_Line\"}"
+    },
+    {
+      "id": "b7b48246-37fe-41a3-a8be-9d6333c745fb",
+      "name": "Railway (CPKC_Line)",
+      "sourceId": "b468dbb1-bf24-4f7d-bdc2-ccb9ab5835cc",
+      "sourceLayerId": "CPKC_Line",
+      "options": "{\"color\":\"#744EC2\",\"type\":\"vector\",\"visible\":true,\"sourceLayer\":\"CPKC_Line\"}"
+    },
+    {
+      "id": "1586bd47-8f8f-4b06-ba91-612b76481394",
+      "name": "Railway (CSXT_Line)",
+      "sourceId": "b468dbb1-bf24-4f7d-bdc2-ccb9ab5835cc",
+      "sourceLayerId": "CSXT_Line",
+      "options": "{\"color\":\"#E044A7\",\"type\":\"vector\",\"visible\":true,\"sourceLayer\":\"CSXT_Line\"}"
+    },
+    {
+      "id": "e0a2e44a-2e48-4f88-940b-52e59941f57f",
+      "name": "Railway (NS_Line)",
+      "sourceId": "b468dbb1-bf24-4f7d-bdc2-ccb9ab5835cc",
+      "sourceLayerId": "NS_Line",
+      "options": "{\"color\":\"#D64550\",\"type\":\"vector\",\"visible\":true,\"sourceLayer\":\"NS_Line\"}"
+    },
+    {
+      "id": "22945c95-eb4a-4647-a6c5-3d0140dff3cb",
+      "name": "Railway (UP_Line)",
+      "sourceId": "b468dbb1-bf24-4f7d-bdc2-ccb9ab5835cc",
+      "sourceLayerId": "UP_Line",
+      "options": "{\"color\":\"#0C00D9\",\"type\":\"vector\",\"visible\":true,\"sourceLayer\":\"UP_Line\"}"
+    }
+  ]
+}

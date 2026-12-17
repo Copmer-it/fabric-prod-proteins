@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "TransportationPrices"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f325ebbe-0a93-958b-4e2d-952faf2a488f"
+  }
+}

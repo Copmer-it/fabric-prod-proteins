@@ -1,0 +1,16 @@
+relationship afb8c63c-eccb-1409-7840-4308b9259b6f
+	fromColumn: rail_weekly.State
+	toColumn: states.state
+
+relationship ccddf62e-6286-7191-d0f3-7db8fdc20f0c
+	fromColumn: truck_barge_weekly.State
+	toColumn: states.state
+
+relationship 3977ee43-cf9b-f07f-0c39-d5bafb134af3
+	fromColumn: truck_barge_weekly.WeekStart
+	toColumn: calendar.Date
+
+relationship ee0a5704-b868-b8db-b48b-e35fdd78d34c
+	fromColumn: rail_weekly.WeekStart
+	toColumn: calendar.Date
+

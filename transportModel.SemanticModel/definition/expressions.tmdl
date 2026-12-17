@@ -1,0 +1,11 @@
+expression 'DirectLake - Railway_Data' =
+		let
+		    Source = AzureStorage.DataLake("https://onelake.dfs.fabric.microsoft.com/3bdb4003-e290-43cd-8576-47c0416a0051/eaef0938-24d3-446a-97b9-1935c286910b", [HierarchicalNavigation=true])
+		in
+		    Source
+	lineageTag: 01482748-62aa-48aa-962b-3679f2613d1b
+
+	annotation PBI_IncludeFutureArtifacts = False
+
+	annotation PBI_RemovedChildren = [{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dbo].[rail_weekly]"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dbo].[truck_barge_weekly]"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dbo].[rail_config]"}},"objectType":"Table"}]
+

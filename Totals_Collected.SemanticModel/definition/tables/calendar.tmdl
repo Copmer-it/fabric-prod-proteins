@@ -1,0 +1,169 @@
+table calendar
+	lineageTag: dd8599f7-1f38-4b7f-9364-e130592a6634
+	sourceLineageTag: [dbo].[calendar]
+
+	column Date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 6a89f9b2-c6fa-4c89-882e-01a36398d40a
+		sourceLineageTag: Date
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 8305c3bd-bd79-438c-8570-3fd0a8133141
+		sourceLineageTag: Year
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: int64
+		formatString: 0
+		lineageTag: c07c0a89-82fa-4e10-b79d-b23d059cb0a5
+		sourceLineageTag: Month
+		summarizeBy: none
+		sourceColumn: Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column Day
+		dataType: int64
+		formatString: 0
+		lineageTag: de821fc8-8870-4163-b947-c024ca3e60fc
+		sourceLineageTag: Day
+		summarizeBy: none
+		sourceColumn: Day
+
+		annotation SummarizationSetBy = Automatic
+
+	column DayOfWeek
+		dataType: int64
+		formatString: 0
+		lineageTag: 96f63108-8fb0-420f-b417-2bf260234e6d
+		sourceLineageTag: DayOfWeek
+		summarizeBy: none
+		sourceColumn: DayOfWeek
+
+		annotation SummarizationSetBy = Automatic
+
+	column DayName
+		dataType: string
+		lineageTag: 1eaec5f3-1512-4546-9eab-8f98d5d2d1f8
+		sourceLineageTag: DayName
+		summarizeBy: none
+		sourceColumn: DayName
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsWeekend
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: c147a831-6cca-4344-9fe0-1c02753b7223
+		sourceLineageTag: IsWeekend
+		summarizeBy: none
+		sourceColumn: IsWeekend
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthName
+		dataType: string
+		lineageTag: ca92cc68-0962-4331-938b-2686454fee86
+		sourceLineageTag: MonthName
+		summarizeBy: none
+		sourceColumn: MonthName
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearMonth
+		dataType: string
+		lineageTag: f7d86c32-9e33-424d-9692-9ea2163fd63f
+		sourceLineageTag: YearMonth
+		summarizeBy: none
+		sourceColumn: YearMonth
+
+		annotation SummarizationSetBy = Automatic
+
+	column QuarterNumber
+		dataType: int64
+		formatString: 0
+		lineageTag: 71069983-da3d-45fc-ac1a-7149e96243b6
+		sourceLineageTag: QuarterNumber
+		summarizeBy: none
+		sourceColumn: QuarterNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column ISOWeek
+		dataType: int64
+		formatString: 0
+		lineageTag: 594058c4-ffbc-4ec1-829a-7cc09bb4cf6a
+		sourceLineageTag: ISOWeek
+		summarizeBy: none
+		sourceColumn: ISOWeek
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearQuarter
+		dataType: string
+		lineageTag: f4698f7b-be66-4f24-80f2-6af28d4b0686
+		sourceLineageTag: YearQuarter
+		summarizeBy: none
+		sourceColumn: YearQuarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column Week
+		dataType: string
+		lineageTag: 7e389890-c2af-4ade-9566-e2f95ca8fafc
+		sourceLineageTag: Week
+		summarizeBy: none
+		sourceColumn: Week
+		sortByColumn: WeekStart
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column year_iso_calendar
+		dataType: int64
+		formatString: 0
+		lineageTag: 613821c5-8f7a-4d36-a807-5c6975479746
+		sourceLineageTag: year_iso_calendar
+		summarizeBy: none
+		sourceColumn: year_iso_calendar
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeekStart
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 63131f63-8b8d-4433-98db-0378d741df90
+		sourceLineageTag: WeekStart
+		summarizeBy: none
+		sourceColumn: WeekStart
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeekEnd
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 8db0f3ed-a44b-4346-9a3f-ed12635c740b
+		sourceLineageTag: WeekEnd
+		summarizeBy: none
+		sourceColumn: WeekEnd
+
+		annotation SummarizationSetBy = Automatic
+
+	partition calendar = entity
+		mode: directLake
+		source
+			entityName: calendar
+			schemaName: dbo
+			expressionSource: 'DirectLake - Railway_Data'
+

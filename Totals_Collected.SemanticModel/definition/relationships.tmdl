@@ -1,0 +1,4 @@
+relationship 7cbd6ee2-5a10-7fac-2828-91f73a127f0d
+	fromColumn: all_weekly.WeekStart
+	toColumn: calendar.Date
+

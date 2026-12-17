@@ -1,0 +1,92 @@
+table rail_weekly
+	lineageTag: 8e37b2cc-ab7c-4fec-b66e-9178d60bb6c7
+	sourceLineageTag: [dbo].[rail_weekly]
+
+	column State
+		dataType: string
+		lineageTag: 21721a32-9ecb-406e-a63e-2de1acca769f
+		sourceLineageTag: State
+		summarizeBy: none
+		sourceColumn: State
+
+		annotation SummarizationSetBy = Automatic
+
+	column Corridor
+		dataType: string
+		lineageTag: ca750f08-97ac-49d5-a429-14d539e1cc6f
+		sourceLineageTag: Corridor
+		summarizeBy: none
+		sourceColumn: Corridor
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeekStart
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 7919a762-993b-4d9d-9aca-088bbf0d9b3c
+		sourceLineageTag: WeekStart
+		summarizeBy: none
+		sourceColumn: WeekStart
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeekEnd
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 44d78780-9ec2-4dc1-95a8-df24361c1a54
+		sourceLineageTag: WeekEnd
+		summarizeBy: none
+		sourceColumn: WeekEnd
+
+		annotation SummarizationSetBy = Automatic
+
+	column Week
+		dataType: string
+		lineageTag: 1d02c846-50f7-45b0-8bf4-2e3862ce81a2
+		sourceLineageTag: Week
+		summarizeBy: none
+		sourceColumn: Week
+		sortByColumn: WeekStart
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column RailRate
+		dataType: double
+		lineageTag: 69063c21-73dc-42a7-8ed9-b05fd708804f
+		sourceLineageTag: RailRate
+		summarizeBy: sum
+		sourceColumn: RailRate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PlantPrice
+		dataType: double
+		lineageTag: 75e55559-db40-4a3d-99c0-947721f78e57
+		sourceLineageTag: PlantPrice
+		summarizeBy: sum
+		sourceColumn: PlantPrice
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RateSource
+		dataType: string
+		lineageTag: 166ef68c-972c-4a9e-a48c-e6bfaf9e05eb
+		sourceLineageTag: RateSource
+		summarizeBy: none
+		sourceColumn: RateSource
+
+		annotation SummarizationSetBy = Automatic
+
+	partition rail_weekly = entity
+		mode: directLake
+		source
+			entityName: rail_weekly
+			schemaName: dbo
+			expressionSource: 'DirectLake - Railway_Data'
+

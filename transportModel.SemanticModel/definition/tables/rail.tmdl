@@ -1,0 +1,373 @@
+table rail
+	lineageTag: 94e7f38d-7f9c-465b-b7bc-882b7b9a5f96
+	sourceLineageTag: [dbo].[rail]
+
+	column date
+		dataType: string
+		lineageTag: 42f0218c-a63c-490a-a084-fd9bc5bb1c63
+		sourceLineageTag: date
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+	column railroad
+		dataType: string
+		lineageTag: 17ecb6c3-bbe0-438d-ba0f-a9fb30a1fa59
+		sourceLineageTag: railroad
+		summarizeBy: none
+		sourceColumn: railroad
+
+		annotation SummarizationSetBy = Automatic
+
+	column tariff
+		dataType: string
+		lineageTag: fc5df7f8-ee18-41d0-994d-98a2b96ad169
+		sourceLineageTag: tariff
+		summarizeBy: none
+		sourceColumn: tariff
+
+		annotation SummarizationSetBy = Automatic
+
+	column commodity
+		dataType: string
+		lineageTag: a790d010-82a8-4636-807e-13d901740c77
+		sourceLineageTag: commodity
+		summarizeBy: none
+		sourceColumn: commodity
+
+		annotation SummarizationSetBy = Automatic
+
+	column primary_class
+		dataType: string
+		lineageTag: b30d00eb-ffdc-4b07-a32a-c8390f475a28
+		sourceLineageTag: primary_class
+		summarizeBy: none
+		sourceColumn: primary_class
+
+		annotation SummarizationSetBy = Automatic
+
+	column origin_city
+		dataType: string
+		lineageTag: 49724df5-742a-48f4-8639-0351e640cef6
+		sourceLineageTag: origin_city
+		summarizeBy: none
+		sourceColumn: origin_city
+
+		annotation SummarizationSetBy = Automatic
+
+	column origin_state
+		dataType: string
+		lineageTag: 8bfb64dc-1d67-4145-9ec1-016902481cd6
+		sourceLineageTag: origin_state
+		summarizeBy: none
+		sourceColumn: origin_state
+
+		annotation SummarizationSetBy = Automatic
+
+	column origin
+		dataType: string
+		lineageTag: bc6f1bca-c00f-4ac0-9ee4-3b03cd4374d6
+		sourceLineageTag: origin
+		summarizeBy: none
+		sourceColumn: origin
+
+		annotation SummarizationSetBy = Automatic
+
+	column destination_city
+		dataType: string
+		lineageTag: b64e0438-e9c8-4f9c-b937-1dd8ddc28291
+		sourceLineageTag: destination_city
+		summarizeBy: none
+		sourceColumn: destination_city
+
+		annotation SummarizationSetBy = Automatic
+
+	column destination_state
+		dataType: string
+		lineageTag: b3a92cd8-7a40-4d04-86a8-40b5878ff4d2
+		sourceLineageTag: destination_state
+		summarizeBy: none
+		sourceColumn: destination_state
+
+		annotation SummarizationSetBy = Automatic
+
+	column destination
+		dataType: string
+		lineageTag: 73fd9a27-96b0-4008-8dab-b51162902b2d
+		sourceLineageTag: destination
+		summarizeBy: none
+		sourceColumn: destination
+
+		annotation SummarizationSetBy = Automatic
+
+	column route_mileage
+		dataType: string
+		lineageTag: a84fd00d-5264-4d6b-b0f0-8e18381053b8
+		sourceLineageTag: route_mileage
+		summarizeBy: none
+		sourceColumn: route_mileage
+
+		annotation SummarizationSetBy = Automatic
+
+	column train_type
+		dataType: string
+		lineageTag: 8328025e-950a-47bf-88e0-a9580963f062
+		sourceLineageTag: train_type
+		summarizeBy: none
+		sourceColumn: train_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column min_number_of_cars
+		dataType: string
+		lineageTag: daa45d8e-c633-47e4-b936-c708d974a03c
+		sourceLineageTag: min_number_of_cars
+		summarizeBy: none
+		sourceColumn: min_number_of_cars
+
+		annotation SummarizationSetBy = Automatic
+
+	column max_number_of_cars
+		dataType: string
+		lineageTag: 36a15c61-11bc-468b-befe-26e9f0c300ca
+		sourceLineageTag: max_number_of_cars
+		summarizeBy: none
+		sourceColumn: max_number_of_cars
+
+		annotation SummarizationSetBy = Automatic
+
+	column car_ownership
+		dataType: string
+		lineageTag: fbd8d2cf-86f7-433e-83e7-e711599254ed
+		sourceLineageTag: car_ownership
+		summarizeBy: none
+		sourceColumn: car_ownership
+
+		annotation SummarizationSetBy = Automatic
+
+	column rule_11_rate
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: b04ec409-9c99-496d-a76b-eba5fb1a6a82
+		sourceLineageTag: rule_11_rate
+		summarizeBy: none
+		sourceColumn: rule_11_rate
+
+		annotation SummarizationSetBy = Automatic
+
+	column gtr_table
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 8e538760-c811-49fc-8251-7b2842d70024
+		sourceLineageTag: gtr_table
+		summarizeBy: none
+		sourceColumn: gtr_table
+
+		annotation SummarizationSetBy = Automatic
+
+	column car_volume_cubic_feet
+		dataType: string
+		lineageTag: 215d05b9-37ad-4c3f-8f76-69a10f586770
+		sourceLineageTag: car_volume_cubic_feet
+		summarizeBy: none
+		sourceColumn: car_volume_cubic_feet
+
+		annotation SummarizationSetBy = Automatic
+
+	column tariff_per_car
+		dataType: string
+		lineageTag: 6ae24bca-47ee-49f4-b127-5b603a3c5a3a
+		sourceLineageTag: tariff_per_car
+		summarizeBy: none
+		sourceColumn: tariff_per_car
+
+		annotation SummarizationSetBy = Automatic
+
+	column tariff_per_bushel
+		dataType: string
+		lineageTag: 3bca3a11-ca8c-4bef-b861-876c7fc875d3
+		sourceLineageTag: tariff_per_bushel
+		summarizeBy: none
+		sourceColumn: tariff_per_bushel
+
+		annotation SummarizationSetBy = Automatic
+
+	column tariff_per_metric_ton
+		dataType: double
+		lineageTag: 658f3205-90c7-4e85-9052-31ba807bf3ea
+		sourceLineageTag: tariff_per_metric_ton
+		summarizeBy: sum
+		sourceColumn: tariff_per_metric_ton
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column tariff_per_short_ton
+		dataType: string
+		lineageTag: b08cb7df-ff4c-4276-8819-c4ac91cd3d09
+		sourceLineageTag: tariff_per_short_ton
+		summarizeBy: none
+		sourceColumn: tariff_per_short_ton
+
+		annotation SummarizationSetBy = Automatic
+
+	column tariff_per_ton_mile
+		dataType: string
+		lineageTag: e061b5cf-5608-4495-8a4c-1d3d7a5d27f7
+		sourceLineageTag: tariff_per_ton_mile
+		summarizeBy: none
+		sourceColumn: tariff_per_ton_mile
+
+		annotation SummarizationSetBy = Automatic
+
+	column fsc_per_mile
+		dataType: string
+		lineageTag: 81b9bd51-1caa-4cd9-ac41-c493a40f79ba
+		sourceLineageTag: fsc_per_mile
+		summarizeBy: none
+		sourceColumn: fsc_per_mile
+
+		annotation SummarizationSetBy = Automatic
+
+	column fsc_per_car
+		dataType: string
+		lineageTag: 0e26523f-17ce-4ca3-a84d-941f5d5c206f
+		sourceLineageTag: fsc_per_car
+		summarizeBy: none
+		sourceColumn: fsc_per_car
+
+		annotation SummarizationSetBy = Automatic
+
+	column tariff_fsc_per_car
+		dataType: string
+		lineageTag: b429fc68-598f-4bf9-b220-99a0542cf32b
+		sourceLineageTag: tariff_fsc_per_car
+		summarizeBy: none
+		sourceColumn: tariff_fsc_per_car
+
+		annotation SummarizationSetBy = Automatic
+
+	column tariff_fsc_per_bushel
+		dataType: string
+		lineageTag: 104fc523-1ed2-4c9e-ac7d-1ac5904faa21
+		sourceLineageTag: tariff_fsc_per_bushel
+		summarizeBy: none
+		sourceColumn: tariff_fsc_per_bushel
+
+		annotation SummarizationSetBy = Automatic
+
+	column tariff_fsc_per_metric_ton
+		dataType: double
+		lineageTag: 4a6d0e60-adcb-478d-8abf-0031d7de5f19
+		sourceLineageTag: tariff_fsc_per_metric_ton
+		summarizeBy: sum
+		sourceColumn: tariff_fsc_per_metric_ton
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column tariff_fsc_per_short_ton
+		dataType: string
+		lineageTag: b553499b-17d0-4fe9-99d7-17e7430b45eb
+		sourceLineageTag: tariff_fsc_per_short_ton
+		summarizeBy: none
+		sourceColumn: tariff_fsc_per_short_ton
+
+		annotation SummarizationSetBy = Automatic
+
+	column tariff_fsc_per_ton_mile
+		dataType: string
+		lineageTag: 35d33692-9563-493e-a447-17d72ae1c734
+		sourceLineageTag: tariff_fsc_per_ton_mile
+		summarizeBy: none
+		sourceColumn: tariff_fsc_per_ton_mile
+
+		annotation SummarizationSetBy = Automatic
+
+	column item
+		dataType: string
+		lineageTag: e0f386f7-343e-42d1-b2b4-cbee1f1b02c5
+		sourceLineageTag: item
+		summarizeBy: none
+		sourceColumn: item
+
+		annotation SummarizationSetBy = Automatic
+
+	column maximum_load_pounds
+		dataType: string
+		lineageTag: 5215bbca-839c-4d56-bc3a-b28a421ec703
+		sourceLineageTag: maximum_load_pounds
+		summarizeBy: none
+		sourceColumn: maximum_load_pounds
+
+		annotation SummarizationSetBy = Automatic
+
+	column dateKey
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: d352c671-2b39-476d-9a34-ec5d9e8c5e8f
+		sourceLineageTag: dateKey
+		summarizeBy: none
+		sourceColumn: dateKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column corridor
+		dataType: string
+		lineageTag: f56920c5-bd60-4891-ae10-7a47db2b4ff3
+		sourceLineageTag: corridor
+		summarizeBy: none
+		sourceColumn: corridor
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tariff_metric_ton
+		dataType: double
+		lineageTag: 062e7db1-7e76-46e8-bfbf-da178cab4248
+		sourceLineageTag: Tariff_metric_ton
+		summarizeBy: sum
+		sourceColumn: Tariff_metric_ton
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column OwnershipPriority
+		dataType: int64
+		formatString: 0
+		lineageTag: 37c58292-8f0d-4b8f-9fff-391081a1d7e7
+		sourceLineageTag: OwnershipPriority
+		summarizeBy: sum
+		sourceColumn: OwnershipPriority
+
+		annotation SummarizationSetBy = Automatic
+
+	column rn
+		dataType: int64
+		formatString: 0
+		lineageTag: 243e5d64-bdf3-4159-a922-37e420ade70e
+		sourceLineageTag: rn
+		summarizeBy: sum
+		sourceColumn: rn
+
+		annotation SummarizationSetBy = Automatic
+
+	column stateCorridor
+		dataType: string
+		lineageTag: 5999fbd7-cf58-4d7a-a3b7-54a1a1d82823
+		sourceLineageTag: stateCorridor
+		summarizeBy: none
+		sourceColumn: stateCorridor
+
+		annotation SummarizationSetBy = Automatic
+
+	partition rail = entity
+		mode: directLake
+		source
+			entityName: rail
+			schemaName: dbo
+			expressionSource: 'DirectLake - Railway_Data'
+

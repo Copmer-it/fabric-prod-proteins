@@ -1,0 +1,91 @@
+table all_weekly
+	lineageTag: f0dada16-bcda-4c4a-a9f1-6d1d04f4f782
+	sourceLineageTag: [dbo].[all_weekly]
+
+	column State
+		dataType: string
+		lineageTag: 4b333843-d6af-4ad1-a56e-34ec787b6588
+		sourceLineageTag: State
+		summarizeBy: none
+		sourceColumn: State
+
+		annotation SummarizationSetBy = Automatic
+
+	column Corridor
+		dataType: string
+		lineageTag: 82af2711-71d4-41a1-8fa9-366511b8dd2a
+		sourceLineageTag: Corridor
+		summarizeBy: none
+		sourceColumn: Corridor
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeekStart
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: f75d9697-ff1a-49e8-805a-fc7e2b265442
+		sourceLineageTag: WeekStart
+		summarizeBy: none
+		sourceColumn: WeekStart
+
+		annotation SummarizationSetBy = Automatic
+
+	column Week
+		dataType: string
+		lineageTag: 7f562fed-856a-4543-9a50-d8b1902149ac
+		sourceLineageTag: Week
+		summarizeBy: none
+		sourceColumn: Week
+		sortByColumn: WeekStart
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mode
+		dataType: string
+		lineageTag: 7bf14e85-acca-489c-9a74-0fcb29b27f00
+		sourceLineageTag: Mode
+		summarizeBy: none
+		sourceColumn: Mode
+
+		annotation SummarizationSetBy = Automatic
+
+	column Component
+		dataType: string
+		lineageTag: 7e394bb7-31dc-4153-bde4-644443601ddb
+		sourceLineageTag: Component
+		summarizeBy: none
+		sourceColumn: Component
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value
+		dataType: double
+		lineageTag: e8d514b8-0744-46f1-9305-dfa3af05bdd9
+		sourceLineageTag: Value
+		summarizeBy: sum
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column StateCorridor
+		dataType: string
+		lineageTag: f1a8f107-4aee-4fa7-87ae-510283691895
+		sourceLineageTag: StateCorridor
+		summarizeBy: none
+		sourceColumn: StateCorridor
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	partition all_weekly = entity
+		mode: directLake
+		source
+			entityName: all_weekly
+			schemaName: dbo
+			expressionSource: 'DirectLake - Railway_Data'
+

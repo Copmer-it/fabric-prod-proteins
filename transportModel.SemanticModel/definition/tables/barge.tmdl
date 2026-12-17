@@ -1,0 +1,41 @@
+table barge
+	lineageTag: ba67de3b-9fe7-4dd2-a362-9a75e55f3772
+	sourceLineageTag: [dbo].[barge]
+
+	column city
+		dataType: string
+		lineageTag: 9cb74413-bbcc-4c9d-b8ad-76baf5670341
+		sourceLineageTag: city
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column value
+		dataType: double
+		lineageTag: 6c39f78e-b7e4-48ab-8c1d-7c106ec010f8
+		sourceLineageTag: value
+		summarizeBy: sum
+		sourceColumn: value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: c5c1059d-17b6-4b90-abda-67a9ba66f395
+		sourceLineageTag: date
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+	partition barge = entity
+		mode: directLake
+		source
+			entityName: barge
+			schemaName: dbo
+			expressionSource: 'DirectLake - Railway_Data'
+

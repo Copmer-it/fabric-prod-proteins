@@ -1,0 +1,64 @@
+table TotalsMeasures
+	lineageTag: 0c488093-5a62-4457-ab01-4f912dd6c924
+
+	measure Rail_Earliest_Year = year(min(rail_weekly[WeekStart]))
+		formatString: 0
+		lineageTag: 81b43437-2ad2-4706-900b-2f4a158d5500
+
+	measure Rail_Latest_Year = year(max(rail_weekly[WeekStart]))
+		formatString: 0
+		lineageTag: 7c8c879f-4dc4-418a-a5c8-6456e8f3c9a5
+
+	measure Truck_Latest_Year = year(max(truck_barge_weekly[WeekStart]))
+		formatString: 0
+		lineageTag: c7e4a4bd-416d-485e-95a3-95bbfb69984a
+
+	measure Truck_Earliest_Year = year(min(truck_barge_weekly[WeekStart]))
+		formatString: 0
+		lineageTag: 9e8312ee-74ee-45f0-b442-4ce8fa055db5
+
+	measure ShowYearRail =
+			
+			VAR minYear = [Rail_Earliest_Year]
+			RETURN
+			IF(MAX('calendar'[Year]) >= minYear,1,0)
+		formatString: 0
+		lineageTag: 9080f652-29eb-41e5-affa-c81f045c4faa
+
+	measure 'Show Diagram' = ```
+			
+			IF (
+			           ISFILTERED('calendar'[Year])
+			        || ISFILTERED('calendar'[YearQuarter])
+			        || ISFILTERED('states'[state]),
+			    1,
+			    0
+			)
+			
+			```
+		formatString: 0
+		lineageTag: 6f08b91b-b51b-4e1f-a4e4-d656f84c0ad0
+
+	column Column
+		formatString: 0
+		lineageTag: f46e2f40-7927-4c98-bb74-1b27951c103e
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition TotalsMeasures = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = 1c7392edc4eb4bafabfc5fb893a07ea5
+
+	annotation 436ba87b-9c83-4389-a31b-ebd06a36be98 = {"Expression":"{}"}
+
+	annotation 277cc1b9-af89-4597-8e15-cacc25c0886b = ```
+			An Evaluate statement cannot return a table without columns.
+			{"RootActivityId":"C6D1F482-B6B7-49E5-AAF2-95F40624F233"}
+			
+			```
+

@@ -1,0 +1,58 @@
+table TransportMeasures
+	lineageTag: 90fc8516-a60d-45c0-a83d-e8df00d59655
+
+	measure Truck_Earliest_Year = year(min(truck[dateKey]))
+		formatString: 0
+		lineageTag: bc40515c-389d-4528-91e6-f367b5c09de5
+
+	measure Plant_Earliest_Year = year(min(plant[dateKey]))
+		formatString: 0
+		lineageTag: 12570671-4e3d-43ce-8b8d-1a7e01f9e96c
+
+	measure Plant_Latest_Year = year(max(plant[dateKey]))
+		formatString: 0
+		lineageTag: d0102ffd-83a8-4a9f-908e-2a3df9e39dff
+
+	measure Truck_Latest_Year = year(max(truck[dateKey]))
+		formatString: 0
+		lineageTag: 93d4eee4-77b0-4c7d-a92e-1454b4222026
+
+	measure Barge_Earliest_Year = year(min(barge[date]))
+		formatString: 0
+		lineageTag: 7a57d9d8-8a36-46d0-b70f-17e67f278769
+
+	measure Barge_Latest_Year = year(MAX(barge[date]))
+		formatString: 0
+		lineageTag: d9977e18-6fab-4a91-bca7-ac217de9cb46
+
+	measure Rail_Latest_Year = year(max(rail[dateKey]))
+		formatString: 0
+		lineageTag: 6898cb45-48e4-413a-9d30-546bf5540854
+
+	measure Rail_Earliest_Year = year(min(rail[dateKey]))
+		formatString: 0
+		lineageTag: 94d2d632-d3b4-445e-aae5-d635d2f731a8
+
+	column Column
+		formatString: 0
+		lineageTag: da7c5dee-7574-4287-a4fe-3f0852628bc6
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition TransportMeasures = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = a9aacf9065b94f55904e34460d055453
+
+	annotation 436ba87b-9c83-4389-a31b-ebd06a36be98 = {"Expression":"{}"}
+
+	annotation 277cc1b9-af89-4597-8e15-cacc25c0886b = ```
+			An Evaluate statement cannot return a table without columns.
+			{"RootActivityId":"82E7597A-F8FD-41C3-A750-84998D511B2D"}
+			
+			```
+

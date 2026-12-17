@@ -1,0 +1,94 @@
+table truck
+	lineageTag: 155e8b33-cfa6-4396-8a24-a4b7ed29684e
+	sourceLineageTag: [dbo].[truck]
+
+	column year
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: d22847ea-7a76-4b37-830f-b9d0c2ccfef2
+		sourceLineageTag: year
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column quarter
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 10a2bef1-a5dc-4b4a-8a2f-26c3a64d2be4
+		sourceLineageTag: quarter
+		summarizeBy: none
+		sourceColumn: quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 2cf269c9-2bc0-4b2b-a42b-ac204ba0b4b1
+		sourceLineageTag: region
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column date
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 40c09496-8fa2-412c-9961-060462dd990f
+		sourceLineageTag: date
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+	column yearquarter
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 254e7bd3-77c5-4d4d-98dd-aa2e3e80ba45
+		sourceLineageTag: yearquarter
+		summarizeBy: none
+		sourceColumn: yearquarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column rate_mile_trukload
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: f833beae-796e-434c-aa9d-af9635667384
+		sourceLineageTag: rate_mile_trukload
+		summarizeBy: none
+		sourceColumn: rate_mile_trukload
+
+		annotation SummarizationSetBy = Automatic
+
+	column distance
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 2c50d78f-801b-4266-a287-339b23f5fa6a
+		sourceLineageTag: distance
+		summarizeBy: none
+		sourceColumn: distance
+
+		annotation SummarizationSetBy = Automatic
+
+	column dateKey
+		dataType: dateTime
+		formatString: General Date
+		sourceProviderType: date
+		lineageTag: 5015c6c7-cee9-4f44-95e3-ff462f2443c3
+		sourceLineageTag: dateKey
+		summarizeBy: none
+		sourceColumn: dateKey
+
+		annotation SummarizationSetBy = Automatic
+
+	partition truck = entity
+		mode: directLake
+		source
+			entityName: truck
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+	annotation PBI_ResultType = Table
+

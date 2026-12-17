@@ -1,0 +1,48 @@
+table states
+	lineageTag: b1e778c6-5ba3-427f-8eb0-c2bab3cc2f1a
+	sourceLineageTag: [dbo].[states]
+
+	column stateShort
+		dataType: string
+		lineageTag: f0979434-bbce-44cc-9647-5ebafd989009
+		sourceLineageTag: stateShort
+		summarizeBy: none
+		sourceColumn: stateShort
+
+		annotation SummarizationSetBy = Automatic
+
+	column state
+		dataType: string
+		lineageTag: 295b4d93-5acf-44f3-b453-21aefc4b4efd
+		sourceLineageTag: state
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = Automatic
+
+	column included
+		dataType: int64
+		formatString: 0
+		lineageTag: 6eaecc7a-f6ae-408b-bab9-409b70f840cb
+		sourceLineageTag: included
+		summarizeBy: none
+		sourceColumn: included
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: 257d17b2-f3ac-45e5-abb5-46b0766ecff4
+		sourceLineageTag: region
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	partition states = entity
+		mode: directLake
+		source
+			entityName: states
+			schemaName: dbo
+			expressionSource: 'DirectLake - Railway_Data'
+
